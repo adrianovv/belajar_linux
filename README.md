@@ -1,2 +1,10 @@
 # belajar linux
-saya sedang belajar linux untuk pengembangan robotika dan ros 2.
+Reposity latihan saya untuk mempersiapkan diri menjadi Robotics Devloper.
+
+Target:
+-Linux
+-Git
+-C++
+-Python
+-Ros 2
+-Robotics

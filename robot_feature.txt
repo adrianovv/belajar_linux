@@ -1,1 +1,2 @@
-ini adalah fitur robot yang saya kembangkan
+ini adalah fitur robot yang sedang saya kembangkan.
+Fitur ini sedang dikembangkan untuk eksperimen PID robot.
